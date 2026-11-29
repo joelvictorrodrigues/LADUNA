@@ -391,3 +391,9 @@ body{overflow-x:clip}
 .foot-cancel{color:inherit;text-decoration:underline;text-underline-offset:3px;opacity:.85}
 .foot-cancel:hover{opacity:1}
 .foot .shell .foot-links{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px}
+
+/* Barra de cookies de medição (Pixel da Meta só depois do aceite) */
+.consent{position:fixed;left:16px;right:16px;bottom:16px;z-index:80;display:grid;gap:12px;max-width:520px;margin:0 auto;padding:18px;border-radius:18px;background:var(--white);color:var(--black);border:1px solid var(--line);box-shadow:0 20px 40px -16px rgb(45 45 45 / .45);font:500 14px/1.45 var(--font-body)}
+.consent a{color:var(--purple);text-decoration:underline}
+.consent-actions{display:flex;flex-wrap:wrap;gap:10px}
+.consent .btn{min-height:44px;padding:8px 22px}

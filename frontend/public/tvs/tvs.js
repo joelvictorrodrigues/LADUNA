@@ -19,6 +19,9 @@
   const ladunaCria = () => state.plan === 'completo' || (state.plan === 'promo' && state.months >= 6);
 
   document.querySelectorAll('[data-wa]').forEach(a => { a.href = waLink(a.dataset.wa); a.target = '_blank'; a.rel = 'noopener'; });
+  // Medição (Pixel da Meta via medicao.js, só com aceite): clique para conversar no WhatsApp = Contact.
+  const track = (ev, params) => { if (window.ladunaTrack) window.ladunaTrack(ev, params); };
+  document.addEventListener('click', e => { if (e.target.closest('a[href*="wa.me/"]')) track('Contact'); });
 
   const root = document.documentElement, top = $('.top');
   const onScroll = () => {
@@ -145,6 +148,8 @@
   buy.addEventListener('click', async () => {
     if (buy.disabled) return;
     buy.disabled = true; buy.textContent = 'Abrindo o pagamento…';
+    const p = PLANS[state.plan];
+    track('InitiateCheckout', { currency: 'BRL', value: state.pay === 'mensal' ? p.perMonth : p.perMonth * state.months, content_name: p.name, num_items: state.months });
     try {
       const r = await fetch('/.netlify/functions/tvs-checkout', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },

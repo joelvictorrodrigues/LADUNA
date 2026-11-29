@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Quicksand:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/planos/planos.css?v=10">
-<link rel="stylesheet" href="/tvs/tvs.css?v=19">
+<link rel="stylesheet" href="/tvs/tvs.css?v=25">
 <style>
   .thanks{min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:40px 16px}
   .thanks .shell{display:grid;justify-items:center;gap:18px;max-width:560px;text-align:center}
@@ -34,7 +34,11 @@
     <a class="btn btn-ghost" href="/tvs/">Voltar para a página das TVs</a>
   </div>
 </main>
+<script src="/tvs/medicao.js?v=1"></script>
 <script>
+  // Compra concluída no Asaas: avisa a Meta uma vez por aba (o Pixel só sai se a pessoa aceitou os cookies).
+  try { if (!sessionStorage.getItem('laduna-tvs-compra')) { sessionStorage.setItem('laduna-tvs-compra', '1'); ladunaTrack('Purchase', { currency: 'BRL', content_name: 'Anúncio nas TVs PowerFit' }); } } catch (e) {}
+  document.getElementById('wa').addEventListener('click', () => ladunaTrack('Contact'));
   document.getElementById('wa').href = 'https://wa.me/556696361345?text=' + encodeURIComponent('Olá! Acabei de pagar o anúncio nas TVs pelo site. Quero combinar o meu vídeo.');
 </script>
 </body>
