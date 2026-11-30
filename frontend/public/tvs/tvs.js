@@ -103,6 +103,12 @@
       ['Cobrança', 'todo mês'],
       ['Vídeo', video],
       ['Hoje você paga', `<strong id="sumTotal">${brl(lastTotal)}</strong>`]
+    ] : state.plan === 'promo' ? [
+      // Na Promo Black não se mostra valor por mês (só se compra de 2 em 2): mostra o "de" do Essencial (R$ 200/mês)
+      ['Período', period],
+      ['De', `<s>${brl(200 * state.months)}</s>`],
+      ['Vídeo', video],
+      ['Valor total', `<strong id="sumTotal">${brl(lastTotal)}</strong>`]
     ] : [
       ['Valor por mês', brl(p.perMonth)],
       ['Período', period],
@@ -115,7 +121,7 @@
       ? (state.months >= 6 ? 'Com vídeo criado pela LADUNA. Pagamento seguro pelo Asaas: Pix,\u00a0boleto\u00a0ou\u00a0cartão.' : 'Pagamento seguro pelo Asaas: Pix,\u00a0boleto\u00a0ou\u00a0cartão. A partir de 6 meses, a LADUNA cria o seu vídeo.')
       : mensal ? 'Assinatura no cartão de crédito, cobrada sozinha todo mês. Para cancelar, é só falar com a gente no WhatsApp.' : 'Pagamento seguro pelo Asaas: Pix,\u00a0boleto\u00a0ou\u00a0cartão.';
     const go = $('#sumGo');
-    go.href = waLink(`Olá! Tenho uma dúvida sobre anunciar nas telas.\nPlano: ${p.name}\n${mensal ? 'Pagamento: assinatura mensal' : `Período: ${period}`}\nValor: ${brl(total)}${mensal ? ' por mês' : ` (${brl(p.perMonth)} por mês)`}`);
+    go.href = waLink(`Olá! Tenho uma dúvida sobre anunciar nas telas.\nPlano: ${p.name}\n${mensal ? 'Pagamento: assinatura mensal' : `Período: ${period}`}\nValor: ${brl(total)}${mensal ? ' por mês' : state.plan === 'promo' ? '' : ` (${brl(p.perMonth)} por mês)`}`);
     go.target = '_blank'; go.rel = 'noopener';
     const s = $('.summary');
     if (!reduce) { s.classList.remove('flash'); void s.offsetWidth; s.classList.add('flash'); }
