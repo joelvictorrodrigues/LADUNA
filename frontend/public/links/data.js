@@ -16,13 +16,13 @@ const channels = [
 const artwork = {
   contato:{art:'./media/classic/whatsapp.svg',vector:true,theme:'purple'},
   instagram:{art:'./media/classic/instagram.svg',vector:true,theme:'light'},
-  site:{art:'./media/classic/site-real.png',visual:'laptop',theme:'light'},
+  site:{art:'./media/classic/site-real.webp',visual:'laptop',theme:'light'},
   google:{art:'./media/classic/google.svg',vector:true,theme:'purple'},
-  email:{art:'./media/classic/email.png',visual:'typographic',theme:'lilac'},
-  consultoria:{art:'./media/classic/knight.png',theme:'graphite'},
+  email:{art:'./media/classic/email.webp',visual:'typographic',theme:'lilac'},
+  consultoria:{art:'./media/classic/knight.webp',theme:'graphite'},
   tiktok:{art:'./media/classic/tiktok.svg',vector:true,theme:'light'},
   facebook:{art:'./media/classic/facebook.svg',vector:true,theme:'purple'},
   pinterest:{art:'./media/classic/pinterest.svg',visual:'moodboard',theme:'lilac'},
-  avaliacao:{art:'./media/classic/seal.png',visual:'comment',theme:'graphite'},
+  avaliacao:{art:'./media/classic/seal.webp',visual:'comment',theme:'graphite'},
 };
 export const links = channels.map(item=>({...item,...artwork[item.id]}));
