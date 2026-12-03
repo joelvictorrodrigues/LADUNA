@@ -42,7 +42,7 @@
 
 [[redirects]]
   from = "https://clientes.ladunastudio.com.br/portal/*"
-  to = "https://laduna.netlify.app/portal/:splat"
+  to = "https://ladunadiretoria.netlify.app/portal/:splat"
   status = 200
   force = true
 
@@ -55,7 +55,7 @@
 
 [[redirects]]
   from = "https://clientes.ladunastudio.com.br/*"
-  to = "https://laduna.netlify.app/portal/:splat"
+  to = "https://ladunadiretoria.netlify.app/portal/:splat"
   status = 200
   force = true
 
