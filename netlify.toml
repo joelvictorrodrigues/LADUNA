@@ -29,6 +29,13 @@
   status = 200
   force = true
 
+# API do Portal no mesmo endereço do site: o portal não depende de sistema.ladunastudio.com.br para entrar.
+[[redirects]]
+  from = "/api/portal-workspace"
+  to = "https://ladunadiretoria.netlify.app/api/portal-workspace"
+  status = 200
+  force = true
+
 [[redirects]]
   from = "/api/portal-presentation"
   to = "https://ladunadiretoria.netlify.app/api/portal-presentation"
