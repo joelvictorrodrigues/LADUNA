@@ -43,9 +43,9 @@ const head = ({ title, description, path, jsonld }) => `<!doctype html>
         <a href="${HOME}#sobre">Sobre</a>
         <a href="${HOME}#faq">Perguntas</a>
         <a class="nav-plan" href="/planos/" data-track="click_cta" data-place="menu-planos">Escolher meu plano</a>
-        <a class="nav-client" href="https://clientes.ladunastudio.com.br" data-track="click_portal">Área do cliente</a>
+        <a class="nav-client" href="https://ladunastudio.com.br/portal/" data-track="click_portal">Área do cliente</a>
       </nav>
-      <a class="btn btn-solid top-client" href="https://clientes.ladunastudio.com.br" data-track="click_portal" data-place="menu">Área do cliente</a>
+      <a class="btn btn-solid top-client" href="https://ladunastudio.com.br/portal/" data-track="click_portal" data-place="menu">Área do cliente</a>
       <a class="btn btn-solid top-cta" href="${HOME}#contato" data-track="click_cta" data-place="menu"><span class="long">Solicitar </span><span class="short">Diagnóstico</span><span class="long-tail">diagnóstico de marketing</span></a>
       <button class="menu-toggle" type="button" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu"><span></span><span></span></button>
     </div>
@@ -83,7 +83,7 @@ const foot = whatsappText => `
       </div>
       <div>
         <strong>Acessos</strong>
-        <a href="https://clientes.ladunastudio.com.br" data-track="click_portal">Área do cliente</a>
+        <a href="https://ladunastudio.com.br/portal/" data-track="click_portal">Área do cliente</a>
         <a href="https://sistema.ladunastudio.com.br">Área ADM</a>
         <a href="/privacidade/">Privacidade</a>
       </div>

@@ -2,6 +2,13 @@
   publish = "public"
   functions = "../netlify/functions"
 
+# Endereço antigo da Área do cliente: leva para o portal no site (o convite e outros parâmetros seguem junto).
+[[redirects]]
+  from = "https://clientes.ladunastudio.com.br/*"
+  to = "https://ladunastudio.com.br/portal/"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "https://sistema.ladunastudio.com.br/*"
   to = "https://ladunadiretoria.netlify.app/:splat"
@@ -25,37 +32,6 @@
 [[redirects]]
   from = "/api/portal-presentation"
   to = "https://ladunadiretoria.netlify.app/api/portal-presentation"
-  status = 200
-  force = true
-
-[[redirects]]
-  from = "https://clientes.ladunastudio.com.br/.netlify/functions/*"
-  to = "https://laduna.netlify.app/.netlify/functions/:splat"
-  status = 200
-  force = true
-
-[[redirects]]
-  from = "https://clientes.ladunastudio.com.br/assets/*"
-  to = "https://laduna.netlify.app/assets/:splat"
-  status = 200
-  force = true
-
-[[redirects]]
-  from = "https://clientes.ladunastudio.com.br/portal/*"
-  to = "https://ladunadiretoria.netlify.app/portal/:splat"
-  status = 200
-  force = true
-
-# Apresentação isolada do Portal: mesmo endereço do portal, servida pelo Executivo com política própria (sandbox).
-[[redirects]]
-  from = "https://clientes.ladunastudio.com.br/api/portal-presentation"
-  to = "https://ladunadiretoria.netlify.app/api/portal-presentation"
-  status = 200
-  force = true
-
-[[redirects]]
-  from = "https://clientes.ladunastudio.com.br/*"
-  to = "https://ladunadiretoria.netlify.app/portal/:splat"
   status = 200
   force = true
 
