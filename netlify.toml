@@ -8,6 +8,26 @@
   status = 200
   force = true
 
+# Portal do Cliente: o endereco do site mostra o portal publicado pelo Sistema Executivo.
+# Assim o cliente sempre ve a versao atual; a copia antiga em frontend/public/portal/ deixa de ser usada.
+[[redirects]]
+  from = "/portal"
+  to = "https://ladunadiretoria.netlify.app/portal/"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/portal/*"
+  to = "https://ladunadiretoria.netlify.app/portal/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/portal-presentation"
+  to = "https://ladunadiretoria.netlify.app/api/portal-presentation"
+  status = 200
+  force = true
+
 [[redirects]]
   from = "https://clientes.ladunastudio.com.br/.netlify/functions/*"
   to = "https://laduna.netlify.app/.netlify/functions/:splat"
@@ -43,7 +63,7 @@
   for = "/portal/*"
   [headers.values]
     Cache-Control = "no-store, max-age=0"
-    Content-Security-Policy = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://sistema.ladunastudio.com.br https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://*.firebaseio.com https://*.firebasedatabase.app; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
+    Content-Security-Policy = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https:; media-src 'self' blob:; worker-src 'self' blob:; connect-src 'self' https://sistema.ladunastudio.com.br https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://*.firebaseio.com https://*.firebasedatabase.app; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
     Referrer-Policy = "strict-origin-when-cross-origin"
     X-Content-Type-Options = "nosniff"
     X-Frame-Options = "SAMEORIGIN"
