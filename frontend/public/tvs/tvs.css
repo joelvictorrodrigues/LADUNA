@@ -397,3 +397,7 @@ body{overflow-x:clip}
 .consent a{color:var(--purple);text-decoration:underline}
 .consent-actions{display:flex;flex-wrap:wrap;gap:10px}
 .consent .btn{min-height:44px;padding:8px 22px}
+
+/* Sem a Promo Black: 3 planos */
+.cards.cards-4.cards-3x{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:1180px) and (min-width:861px){.cards.cards-4.cards-3x{grid-template-columns:repeat(3,minmax(0,1fr))}}

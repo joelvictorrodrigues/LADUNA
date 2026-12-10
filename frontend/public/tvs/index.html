@@ -21,7 +21,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Quicksand:wght@500;600&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="/tvs/media/topo.jpg">
 <link rel="stylesheet" href="/planos/planos.css?v=10">
-<link rel="stylesheet" href="/tvs/tvs.css?v=25">
+<link rel="stylesheet" href="/tvs/tvs.css?v=26">
 </head>
 <body>
 <a class="skip" href="#planos">Pular para os planos</a>
@@ -38,7 +38,6 @@
   <section class="hero hero-live">
     <div class="shell hero-in hero-wide">
       <div class="hero-copy">
-        <a class="black-cta" href="#black"><span class="bc-tag"><b>52%</b><small>off</small></span><span class="bc-txt"><b>Promo Black</b><small>Termina em <span data-countdown="short">poucos dias</span></small></span><span class="bc-go" aria-hidden="true">Ver oferta <svg viewBox="0 0 16 16"><path d="M8 3v10M3.5 8.5L8 13l4.5-4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
         <h1>Sua marca <em>onde o público está.</em></h1>
         <p class="lead-text">Aqui não tem botão de pular anúncio.</p>
         <div class="actions">
@@ -61,24 +60,7 @@
         <h2 id="planos-t">Escolha como anunciar</h2>
         <p class="sec-sub">Contrate por um período fechado ou deixe como assinatura. Sem cobrança escondida.</p>
       </div>
-      <div class="cards cards-4" id="cards">
-        <article class="card card-featured card-black is-on" id="black">
-          <span class="stamp" aria-hidden="true"><b>-52%</b>off</span>
-          <span class="ribbon"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5l1.9 4 4.4.5-3.3 3 .9 4.3L8 11.1l-3.9 2.2.9-4.3-3.3-3 4.4-.5z"/></svg>Só até 10 de dezembro</span>
-          <div class="card-top"><p class="tier">Promo Black</p></div>
-          <h3>O menor valor, só até 10 de dezembro</h3>
-          <div class="timer" aria-live="off"><small>A promoção termina em</small><b data-countdown="long">poucos dias</b></div>
-          <p class="price"><small>R$</small><b>189</b><small>a cada 2 meses</small></p>
-          <p class="plus">De <s>R$ 400</s> por R$ 189</p>
-          <ul>
-            <li>Seu vídeo nas 4 telas de 75 polegadas</li>
-            <li><strong>A partir de 6 meses, a LADUNA cria o seu vídeo de brinde</strong></li>
-            <li>Em 2 ou 4 meses, você envia o vídeo pronto</li>
-            <li>Pacotes de 2, 4, 6, 8, 10 ou 12 meses</li>
-            <li>6 meses por R$ 567 e 12 meses por R$ 1.134</li>
-          </ul>
-          <a class="btn btn-solid pick" href="#simulador" data-plan="promo">Simular este plano</a>
-        </article>
+      <div class="cards cards-4 cards-3x" id="cards">
         <article class="card">
           <div class="card-top"><p class="tier">Essencial</p></div>
           <h3>Você já tem o vídeo? É só colocar no ar</h3>
@@ -117,7 +99,7 @@
           <a class="btn btn-light pick" data-wa="Olá! Quero anunciar nas telas e preciso de um plano personalizado." href="https://wa.me/556696361345">Falar com a LADUNA</a>
         </article>
       </div>
-      <div class="dots" id="cardDots"><button type="button" class="dot-arrow" data-dir="-1" aria-label="Plano anterior"><svg viewBox="0 0 16 16"><path d="M10 3.5L5.5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="dot-row" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></span><button type="button" class="dot-arrow" data-dir="1" aria-label="Próximo plano"><svg viewBox="0 0 16 16"><path d="M6 3.5L10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+      <div class="dots" id="cardDots"><button type="button" class="dot-arrow" data-dir="-1" aria-label="Plano anterior"><svg viewBox="0 0 16 16"><path d="M10 3.5L5.5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="dot-row" aria-hidden="true"><i class="on"></i><i></i><i></i></span><button type="button" class="dot-arrow" data-dir="1" aria-label="Próximo plano"><svg viewBox="0 0 16 16"><path d="M6 3.5L10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
 
     </div>
   </section>
@@ -132,8 +114,7 @@
       <div class="sim">
         <p class="sim-label" id="l-plano">1. Plano</p>
         <div class="modes modes-sim" role="radiogroup" aria-labelledby="l-plano">
-          <button class="mode mode-black" role="radio" aria-checked="true" data-plan="promo"><b>Promo Black</b><span>R$ 189 a cada 2 meses</span><i>Até 10/12</i></button>
-          <button class="mode" role="radio" aria-checked="false" data-plan="essencial"><b>Essencial</b><span>R$ 200 por mês</span></button>
+          <button class="mode" role="radio" aria-checked="true" data-plan="essencial"><b>Essencial</b><span>R$ 200 por mês</span></button>
           <button class="mode" role="radio" aria-checked="false" data-plan="completo"><b>Completo</b><span>R$ 350 por mês</span></button>
         </div>
 
@@ -155,8 +136,8 @@
       <div class="summary reveal" aria-live="polite">
         <div class="sum-plan">
           <p class="sum-k">Seu anúncio</p>
-          <p class="sum-name" id="sumName">Promo Black</p>
-          <p class="sum-mode" id="sumMode">6 meses</p>
+          <p class="sum-name" id="sumName">Essencial</p>
+          <p class="sum-mode" id="sumMode">3 meses</p>
         </div>
         <dl class="sum-lines" id="sumLines"></dl>
         <div class="sum-go">
@@ -230,7 +211,7 @@
       <h2 id="faq-t">Antes de anunciar</h2>
     </div>
     <div class="acc reveal">
-      <details><summary>Preciso ter o vídeo pronto?</summary><p class="ans">Não. A LADUNA cria o vídeo para você no plano Completo ou na Promo Black a partir de 6 meses.</p></details>
+      <details><summary>Preciso ter o vídeo pronto?</summary><p class="ans">Não. A LADUNA cria o vídeo para você no plano Completo.</p></details>
       <details><summary>Em quanto tempo meu vídeo fica pronto?</summary><p class="ans">Em até 2 dias úteis depois da compra.</p></details>
       <details><summary>Não tenho fotos nem vídeos do meu negócio. E agora?</summary><p class="ans">A LADUNA também grava e fotografa para você. É um serviço à parte, feito sob orçamento.</p></details>
       <details><summary>Posso trocar o vídeo durante o período?</summary><p class="ans">Pode. No Essencial, você troca até 1 vez por mês, com adicional de R$ 50 por troca. No Completo, a LADUNA pode mudar o seu vídeo todos os meses.</p></details>
@@ -239,7 +220,6 @@
       <details><summary>Posso pagar vários meses adiantado?</summary><p class="ans">Pode, quantos meses quiser. O anúncio vale da data do pagamento até o fim do período. Exemplo: pagou em 20/11 por 6 meses, fica no ar até 19/05.</p></details>
       <details><summary>Tem assinatura?</summary><p class="ans">Tem, no cartão de crédito. Renova sozinha todo mês. Para cancelar, é só falar com a gente no WhatsApp que a LADUNA cancela para você. No período fechado, a gente avisa antes de acabar.</p></details>
       <details><summary>Quem é cliente mensal LADUNA paga menos?</summary><p class="ans">Sim. Todos os clientes LADUNA têm um desconto especial na mensalidade das TVs.</p></details>
-      <details><summary>Até quando vale a Promo Black?</summary><p class="ans">Até 10 de dezembro. Quem contratar até lá mantém o valor pelo período que escolher.</p></details>
     </div>
   </section>
 
@@ -254,9 +234,9 @@
   </section>
 </main>
 
-<footer class="foot"><div class="shell"><span>Promo Black válida até 10/12/2026. Valores sujeitos a mudança com aviso prévio.</span><span class="foot-links"><a class="foot-cancel" href="/tvs/termos/">Termos</a><a class="foot-cancel" href="/privacidade/">Privacidade</a><a class="foot-cancel" href="https://wa.me/556696361345" data-wa="Olá! Quero cancelar a minha assinatura dos anúncios nas TVs.">Cancelar minha assinatura</a></span><span>LADUNA Studio · CNPJ 64.110.259/0001-78</span><img class="foot-logo" src="/planos/media/laduna-logo-240.png" width="240" height="64" alt="LADUNA Studio" loading="lazy"></div></footer>
+<footer class="foot"><div class="shell"><span>Valores sujeitos a mudança com aviso prévio.</span><span class="foot-links"><a class="foot-cancel" href="/tvs/termos/">Termos</a><a class="foot-cancel" href="/privacidade/">Privacidade</a><a class="foot-cancel" href="https://wa.me/556696361345" data-wa="Olá! Quero cancelar a minha assinatura dos anúncios nas TVs.">Cancelar minha assinatura</a></span><span>LADUNA Studio · CNPJ 64.110.259/0001-78</span><img class="foot-logo" src="/planos/media/laduna-logo-240.png" width="240" height="64" alt="LADUNA Studio" loading="lazy"></div></footer>
 <noscript><p style="padding:16px;text-align:center">Ative o JavaScript para usar o simulador, ou fale com a gente pelo WhatsApp: (66) 99636-1345.</p></noscript>
 <script src="/tvs/medicao.js?v=2"></script>
-<script src="/tvs/tvs.js?v=12" defer></script>
+<script src="/tvs/tvs.js?v=13" defer></script>
 </body>
 </html>

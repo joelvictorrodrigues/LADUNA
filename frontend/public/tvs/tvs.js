@@ -8,11 +8,10 @@
 
   const M12 = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12];
   const PLANS = {
-    promo: { name: 'Promo Black', perMonth: 94.5, months: [2, 4, 6, 8, 10, 12], def: 6 },
     essencial: { name: 'Essencial', perMonth: 200, months: M12, def: 3 },
     completo: { name: 'Completo', perMonth: 350, months: M12, def: 3 }
   };
-  const state = { plan: 'promo', months: 6, pay: 'pacote' };
+  const state = { plan: 'essencial', months: 3, pay: 'pacote' };
 
   const brl = n => n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' }).replace(/,00$/, '');
   // Quem cria o vídeo: Completo sempre; Promo Black a partir de 6 meses.
@@ -53,7 +52,7 @@
   if (tick()) { const t = setInterval(() => { if (!tick()) clearInterval(t); }, 1000); }
 
   // Valor total "correndo" até o número novo
-  let lastTotal = 567, tweenId = 0;
+  let lastTotal = 600, tweenId = 0;
   const tweenTotal = to => {
     const el = $('#sumTotal'), from = lastTotal; lastTotal = to;
     if (!el) return;
